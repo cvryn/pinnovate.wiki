@@ -16,7 +16,7 @@
 * Users should be able to delete their boards.
 ## 4. Tags
 * Users should be able to view tags on Pins.
-* Users should be able to add tags to their Pins.
+* Users should be able to create tags to add to their Pins.
 * Users should be able to update tags on their Pins.
 * Users should be able to delete tags from their Pins.
 ## 5. Favorites
