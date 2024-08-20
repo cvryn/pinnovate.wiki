@@ -71,4 +71,30 @@
 * As a logged in user, I want to be able to delete my Pins by clicking a Delete button associated with the Pin anywhere that Pin appears.
   * When I'm on the `/pins`, `/pins/:pinId`, or `/users/:id/pins` pages:
     * I can click "Delete" to permanently delete a Pin I have posted.
-      * So that when I realize I shouldn't have publicly posted a pin, I can easily remove it.
+      * So that when I realize I shouldn't have publicly posted a Pin, I can easily remove it.
+
+
+## Comments
+### Creating Comments
+* As a logged in user, I want to be able to leave a comment on any Pin.
+  * When I'm on the /pins/:pinId page:
+    * I can write and submit a comment on the Pin.
+      * So that I can share my thoughts, feedback, or ask questions about the Pin.
+
+### Viewing Comments
+* As a logged in or logged out user, I want to be able to view comments on a specific Pin.
+  * When I'm on the /pins/:pinId page:
+   * I can see all comments associated with the Pin, including the username of the commenter and the date the comment was posted.
+    * So that I can read and engage with other users' thoughts on the Pin.
+
+### Updating Comments
+* As a logged in user, I want to be able to edit my own comments.
+  * To edit a specific comment when I'm on the /pins/:pinId page:
+    * I can click "Edit" next to my comment to make changes.
+      * So that I can correct any mistakes or update my comment if I have additional thoughts.
+
+### Deleting Comments
+* As a logged in user, I want to be able to delete my own comments.
+  * When I'm on the /pins/:pinId page:
+    * I can click "Delete" next to my comment to remove it permanently.
+      * So that I can remove any comments I no longer wish to display on the platform.
